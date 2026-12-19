@@ -1,0 +1,35 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.green {
+  background: var(--color-green-tint);
+  color: var(--color-green);
+}
+
+.amber {
+  background: #fef3e2;
+  color: #a05a00;
+}
+
+.red {
+  background: var(--color-coral-tint);
+  color: var(--color-coral);
+}
+
+.blue {
+  background: var(--color-blue-tint);
+  color: var(--color-blue-dark);
+}
+
+.grey {
+  background: var(--color-mist-deep);
+  color: var(--color-ink-soft);
+}

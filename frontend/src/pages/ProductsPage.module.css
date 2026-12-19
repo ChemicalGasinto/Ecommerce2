@@ -1,0 +1,171 @@
+.page {
+  padding: 40px 24px 80px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.title {
+  font-size: 1.9rem;
+}
+
+.count {
+  margin-top: 6px;
+  font-size: 0.88rem;
+  color: var(--color-ink-soft);
+  font-family: var(--font-mono);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filterToggle {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-paper);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.sortSelect {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-paper);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 92px;
+}
+
+.sidebarHeader {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.closeFilters {
+  background: none;
+  border: none;
+}
+
+.sidebar h2 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-soft);
+  margin-bottom: 12px;
+}
+
+.filterHeading {
+  margin-top: 26px;
+}
+
+.categoryList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.categoryList button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: var(--color-ink);
+  transition: background var(--transition);
+}
+
+.categoryList button span {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-ink-soft);
+}
+
+.categoryList button:hover {
+  background: var(--color-mist);
+}
+
+.categoryActive {
+  background: var(--color-blue-tint) !important;
+  color: var(--color-blue-dark) !important;
+  font-weight: 600;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 60px 0;
+  color: var(--color-ink-soft);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filterToggle {
+    display: inline-flex;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 20% 0 0;
+    z-index: 150;
+    background: var(--color-paper);
+    padding: 24px;
+    transform: translateX(-100%);
+    transition: transform var(--transition);
+    overflow-y: auto;
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebarHeader {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    inset: 0 10% 0 0;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}

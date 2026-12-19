@@ -1,0 +1,155 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: var(--color-mist);
+  background-image: radial-gradient(var(--color-line-strong) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 40px 36px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.logoMark {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.logoText {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  width: fit-content;
+  margin: 0 auto 18px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-blue-dark);
+  background: var(--color-blue-tint);
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.title {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--color-ink-soft);
+  font-size: 0.86rem;
+  margin-top: 8px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.inputWrap {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: var(--color-ink-soft);
+  transition: border-color var(--transition);
+}
+
+.inputWrap:focus-within {
+  border-color: var(--color-blue);
+}
+
+.inputWrap input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 0.92rem;
+  color: var(--color-ink);
+}
+
+.error {
+  font-size: 0.82rem;
+  color: var(--color-coral);
+  background: var(--color-coral-tint);
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+.submitBtn {
+  margin-top: 4px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  border: none;
+  border-radius: 999px;
+  padding: 13px;
+  font-weight: 600;
+  font-size: 0.94rem;
+  transition: background var(--transition);
+}
+
+.submitBtn:hover {
+  background: var(--color-blue);
+}
+
+.backLink {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 0.84rem;
+}
+
+.backLink a {
+  color: var(--color-ink-soft);
+  transition: color var(--transition);
+}
+
+.backLink a:hover {
+  color: var(--color-blue);
+}

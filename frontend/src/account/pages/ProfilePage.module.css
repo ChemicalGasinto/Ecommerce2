@@ -1,0 +1,121 @@
+.form {
+  overflow: visible;
+}
+
+.formBody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.avatarRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatarLg {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-blue);
+  color: var(--color-paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.avatarHint {
+  font-size: 0.76rem;
+  color: var(--color-ink-soft);
+  margin-top: 6px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formRow label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.formRow input {
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.formRow input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+}
+
+.subHeading {
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding-top: 4px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 16px;
+}
+
+.prefsList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.prefRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 2px;
+  font-size: 0.86rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.prefRow:last-child {
+  border-bottom: none;
+}
+
+.prefRow input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-blue);
+}
+
+.formActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.savedNote {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-green);
+}
+
+@media (max-width: 780px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

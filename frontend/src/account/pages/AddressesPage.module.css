@@ -1,0 +1,123 @@
+.form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formRow label {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.formRow input {
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.formRow input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+}
+
+.form button[type='submit'] {
+  align-self: flex-start;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 18px 20px;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cardLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.defaultTag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-blue-dark);
+  background: var(--color-blue-tint);
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+
+.cardBody {
+  font-size: 0.86rem;
+  color: var(--color-ink-soft);
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.cardActions {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-line);
+}
+
+.textBtn {
+  background: none;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-blue);
+}
+
+.textBtn:hover {
+  color: var(--color-blue-dark);
+}
+
+.textBtnDanger {
+  background: none;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-coral);
+}
+
+.textBtnDanger:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 780px) {
+  .formGrid,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

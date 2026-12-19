@@ -1,0 +1,199 @@
+.form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formRow label {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.formRow select,
+.formRow input,
+.formRow textarea {
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.formRow select:focus,
+.formRow input:focus,
+.formRow textarea:focus {
+  outline: none;
+  border-color: var(--color-blue);
+}
+
+.channelGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.channelCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.channelCard:hover {
+  border-color: var(--color-ink);
+}
+
+.channelCardActive {
+  border-color: var(--color-blue);
+  background: var(--color-blue-tint);
+}
+
+.channelCard input {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-blue);
+}
+
+.channelLabel {
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.channelHint {
+  font-size: 0.72rem;
+  color: var(--color-ink-soft);
+  line-height: 1.4;
+}
+
+.error {
+  font-size: 0.82rem;
+  color: var(--color-coral);
+  background: var(--color-coral-tint);
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+.form button[type='submit'] {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Message history */
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+}
+
+.historyItem {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.historyItem:last-child {
+  border-bottom: none;
+}
+
+.historyTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.historySubject {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.historyTime {
+  font-size: 0.72rem;
+  color: var(--color-ink-soft);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.historyBody {
+  font-size: 0.82rem;
+  color: var(--color-ink-soft);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.historyMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.directionTag {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.directionOutbound {
+  color: var(--color-blue-dark);
+  background: var(--color-blue-tint);
+}
+
+.directionInbound {
+  color: var(--color-green);
+  background: var(--color-green-tint);
+}
+
+.historyRecipient {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.historyChannels {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.channelChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-blue-dark);
+  background: var(--color-blue-tint);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+@media (max-width: 780px) {
+  .channelGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,27 @@
+.page {
+  padding: 110px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-blue);
+  letter-spacing: 0.06em;
+}
+
+.title {
+  margin-top: 12px;
+  font-size: 1.8rem;
+}
+
+.description {
+  margin-top: 12px;
+  color: var(--color-ink-soft);
+  max-width: 380px;
+  margin-bottom: 28px;
+}

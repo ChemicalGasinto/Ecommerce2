@@ -1,0 +1,117 @@
+.searchForm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  padding: 6px 6px 6px 18px;
+  max-width: 480px;
+}
+
+.searchIcon {
+  color: var(--color-ink-soft);
+  flex-shrink: 0;
+}
+
+.searchForm input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.9rem;
+  min-width: 0;
+}
+
+.errorNote {
+  margin-top: 12px;
+  font-size: 0.84rem;
+  color: var(--color-coral);
+}
+
+.orderSummary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  border-bottom: 1px solid var(--color-line);
+  flex-wrap: wrap;
+}
+
+.orderImg {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: var(--color-mist);
+  flex-shrink: 0;
+}
+
+.orderName {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.orderMeta {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  margin-top: 3px;
+}
+
+.orderSummary > div:nth-child(2) {
+  flex: 1;
+  min-width: 180px;
+}
+
+.trackerWrap {
+  padding: 20px 24px 28px;
+}
+
+.quickList {
+  margin-top: 24px;
+}
+
+.quickListLabel {
+  font-size: 0.82rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 8px;
+}
+
+.quickListRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.quickChip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-paper);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.quickChip:hover {
+  border-color: var(--color-blue);
+  background: var(--color-blue-tint);
+}
+
+@media (max-width: 640px) {
+  .searchForm {
+    max-width: none;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+  }
+  .searchForm input {
+    width: 100%;
+    order: 3;
+    padding-top: 6px;
+  }
+  .searchForm button {
+    margin-left: auto;
+  }
+}

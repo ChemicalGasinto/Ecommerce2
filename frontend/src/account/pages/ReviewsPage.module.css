@@ -1,0 +1,55 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.reviewRow {
+  display: flex;
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.reviewImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: var(--color-mist);
+  flex-shrink: 0;
+}
+
+.reviewBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.reviewHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.reviewProductName {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.reviewProductName:hover {
+  color: var(--color-blue);
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+  margin-top: 6px;
+}
+
+.reviewText {
+  font-size: 0.86rem;
+  color: var(--color-ink-soft);
+  margin-top: 8px;
+  line-height: 1.5;
+}

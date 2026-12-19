@@ -1,0 +1,88 @@
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  margin-bottom: 18px;
+  transition: color var(--transition);
+}
+
+.backLink:hover {
+  color: var(--color-blue);
+}
+
+.itemList {
+  padding: 4px 20px;
+}
+
+.itemList li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.itemList li:last-child {
+  border-bottom: none;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px 18px;
+  border-top: 1px solid var(--color-line);
+  margin-top: 4px;
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.statusUpdater {
+  padding: 18px 20px 20px;
+}
+
+.statusSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.stepDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 2px solid var(--color-line-strong);
+  flex-shrink: 0;
+}
+
+.stepDone {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.stepDone .stepDot {
+  background: var(--color-green);
+  border-color: var(--color-green);
+}
+
+.customerBlock {
+  padding: 16px 20px 20px;
+}
+
+.customerName {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.customerName a {
+  color: var(--color-blue);
+}

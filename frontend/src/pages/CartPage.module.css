@@ -1,0 +1,240 @@
+.page {
+  padding: 40px 24px 80px;
+}
+
+.title {
+  font-size: 1.9rem;
+}
+
+.subtitle {
+  margin-top: 6px;
+  color: var(--color-ink-soft);
+  font-size: 0.9rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 40px;
+  margin-top: 32px;
+  align-items: start;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 84px 1fr auto auto;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+}
+
+.itemImageLink {
+  display: block;
+}
+
+.itemImage {
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: var(--color-mist);
+}
+
+.itemInfo {
+  min-width: 0;
+}
+
+.itemName {
+  font-weight: 600;
+  font-size: 0.96rem;
+  display: block;
+  transition: color var(--transition);
+}
+
+.itemName:hover {
+  color: var(--color-blue);
+}
+
+.itemSpec {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  margin-top: 4px;
+}
+
+.removeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: var(--color-ink-soft);
+  font-size: 0.78rem;
+  transition: color var(--transition);
+}
+
+.removeBtn:hover {
+  color: var(--color-coral);
+}
+
+.qtyControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-family: var(--font-mono);
+}
+
+.qtyControls button {
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  color: var(--color-ink);
+}
+
+.itemPrice {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.summary {
+  position: sticky;
+  top: 92px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  background: var(--color-mist);
+}
+
+.summaryTitle {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  padding: 8px 0;
+  font-family: var(--font-mono);
+}
+
+.shippingNote {
+  font-size: 0.76rem;
+  color: var(--color-blue-dark);
+  margin: -2px 0 4px;
+}
+
+.summaryTotal {
+  border-top: 1px solid var(--color-line-strong);
+  margin-top: 8px;
+  padding-top: 14px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 18px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  border: none;
+  border-radius: 999px;
+  padding: 14px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background var(--transition);
+}
+
+.checkoutBtn:hover {
+  background: var(--color-blue);
+}
+
+.secureNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 14px;
+  font-size: 0.76rem;
+  color: var(--color-ink-soft);
+}
+
+.emptyPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 100px 24px;
+  gap: 8px;
+}
+
+.emptyIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--color-mist);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  color: var(--color-ink-soft);
+}
+
+.emptyPage h1 {
+  font-size: 1.5rem;
+}
+
+.emptyPage p {
+  color: var(--color-ink-soft);
+  max-width: 360px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .summary {
+    position: static;
+  }
+  .item {
+    grid-template-columns: 64px 1fr;
+    grid-template-areas:
+      'image info'
+      'qty price';
+    row-gap: 12px;
+  }
+  .itemImageLink {
+    grid-area: image;
+  }
+  .itemImage {
+    width: 64px;
+    height: 64px;
+  }
+  .itemInfo {
+    grid-area: info;
+  }
+  .qtyControls {
+    grid-area: qty;
+    width: fit-content;
+  }
+  .itemPrice {
+    grid-area: price;
+    justify-self: end;
+    align-self: center;
+  }
+}

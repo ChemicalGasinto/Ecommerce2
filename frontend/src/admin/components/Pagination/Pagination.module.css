@@ -1,0 +1,48 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 4px 4px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rangeLabel {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  font-family: var(--font-mono);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controls button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.controls button:hover:not(:disabled) {
+  background: var(--color-mist);
+  border-color: var(--color-ink);
+}
+
+.controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageLabel {
+  font-size: 0.82rem;
+  font-weight: 500;
+  font-family: var(--font-mono);
+}

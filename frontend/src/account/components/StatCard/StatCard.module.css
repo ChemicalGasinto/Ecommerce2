@@ -1,0 +1,59 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-line-strong);
+}
+
+.iconWrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.blue {
+  background: var(--color-blue-tint);
+  color: var(--color-blue-dark);
+}
+
+.amber {
+  background: #fef3e2;
+  color: #a05a00;
+}
+
+.green {
+  background: var(--color-green-tint);
+  color: var(--color-green);
+}
+
+.coral {
+  background: var(--color-coral-tint);
+  color: var(--color-coral);
+}
+
+.label {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  font-weight: 500;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 3px;
+  letter-spacing: -0.01em;
+}

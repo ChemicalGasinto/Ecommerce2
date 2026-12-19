@@ -1,0 +1,150 @@
+.footer {
+  background: var(--color-ink);
+  color: #c7c9d1;
+  padding: 64px 0 28px;
+  margin-top: 40px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1fr 2.4fr;
+  gap: 48px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.brandBlock {
+  max-width: 280px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.logoMark {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--color-blue);
+  color: var(--color-paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.logoText {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--color-paper);
+}
+
+.tagline {
+  margin-top: 16px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #9fa1ac;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.socialLink {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c7c9d1;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.socialLink:hover {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  color: var(--color-paper);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.columnTitle {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-paper);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 18px;
+}
+
+.columnList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.columnLink {
+  font-size: 0.88rem;
+  color: #9fa1ac;
+  transition: color var(--transition);
+}
+
+.columnLink:hover {
+  color: var(--color-paper);
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24px;
+  font-size: 0.82rem;
+  color: #9fa1ac;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 20px;
+}
+
+.legalLinks a:hover {
+  color: var(--color-paper);
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .brandBlock {
+    max-width: none;
+  }
+  .columns {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 48px 0 20px;
+  }
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

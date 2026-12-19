@@ -1,0 +1,152 @@
+.rangeSwitch {
+  display: flex;
+  gap: 2px;
+  background: var(--color-mist);
+  border-radius: 999px;
+  padding: 3px;
+  flex-wrap: wrap;
+}
+
+.rangeSwitch button {
+  background: none;
+  border: none;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  transition: background var(--transition), color var(--transition);
+  white-space: nowrap;
+}
+
+.rangeActive {
+  background: var(--color-paper) !important;
+  color: var(--color-ink) !important;
+  box-shadow: var(--shadow-sm);
+}
+
+.metricToggleRow {
+  display: flex;
+  gap: 8px;
+  padding: 14px 20px 0;
+  flex-wrap: wrap;
+}
+
+.metricToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  transition: border-color var(--transition), color var(--transition), background var(--transition);
+}
+
+.metricDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-line-strong);
+  transition: background var(--transition);
+}
+
+.metricToggleActive {
+  border-color: var(--metric-color);
+  color: var(--color-ink);
+  background: color-mix(in srgb, var(--metric-color) 8%, white);
+}
+
+.metricToggleActive .metricDot {
+  background: var(--metric-color);
+}
+
+.chartWrap {
+  padding: 8px 12px 12px;
+}
+
+.pieWrap {
+  padding: 16px 16px 0;
+}
+
+.statusList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 20px 18px;
+}
+
+.statusList li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 0;
+  font-size: 0.83rem;
+}
+
+.statusDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.statusName {
+  flex: 1;
+  color: var(--color-ink-soft);
+}
+
+.statusCount {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.rankBadge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-ink-soft);
+  width: 20px;
+  flex-shrink: 0;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 20px 18px;
+}
+
+.activityList li {
+  display: flex;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.activityList li:last-child {
+  border-bottom: none;
+}
+
+.activityDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-blue);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.activityText {
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.activityTime {
+  font-size: 0.74rem;
+  color: var(--color-ink-soft);
+  margin-top: 3px;
+  font-family: var(--font-mono);
+}

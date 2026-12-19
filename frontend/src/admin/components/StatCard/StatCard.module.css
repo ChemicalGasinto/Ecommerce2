@@ -1,0 +1,70 @@
+.card {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-line-strong);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  font-weight: 500;
+}
+
+.iconWrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--color-blue-tint);
+  color: var(--color-blue-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin-top: 10px;
+  letter-spacing: -0.01em;
+}
+
+.change {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+.up {
+  color: var(--color-green);
+}
+
+.down {
+  color: var(--color-coral);
+}
+
+.comparison {
+  margin-left: 4px;
+  color: var(--color-ink-soft);
+  font-weight: 400;
+  font-family: var(--font-body);
+}
